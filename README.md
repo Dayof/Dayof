@@ -19,4 +19,4 @@ Previously Staff Engineer at LandingAI. Based in Rio de Janeiro 🇧🇷
 
 ### Say hi
 
-[LinkedIn](https://www.linkedin.com/in/dayoff/) · [X](https://x.com/daayoff) · `¯\_(ツ)_/¯`
+[LinkedIn](https://www.linkedin.com/in/dayoff/) · [X](https://x.com/dayoffdev) · `¯\_(ツ)_/¯`
